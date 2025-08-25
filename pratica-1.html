@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prática 1 - DevSecOps</title>
+  <link rel="stylesheet" href="src/css/trilha-1.css">
+  <link rel="stylesheet" href="src/css/pratica.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <a href="index.html"><h2>Script<span>Hadder</span></h2>
+          <img src="src/img/icone-sem-fundo.png" alt="Ícone"></a>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html">Início</a></li>
+        </ul>
+        <div class="hamburguer" id="hamburguer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Prática -->
+  <section id="trilha-devsecops" class="practice-section">
+    <div class="practice-container">
+      <h2>📝 Prática 1 - Análise do SDLC no site ScriptHadder</h2>
+      <p>
+        Nesta atividade, você irá aplicar os conceitos do <strong>SDLC (Software Development Life Cycle)</strong> 
+        para analisar e documentar o processo de desenvolvimento do <strong>site ScriptHadder</strong>.
+      </p>
+
+      <div class="practice-steps">
+        <h3>📌 Instruções:</h3>
+        <ol>
+          <li><strong>Planejamento:</strong> Identifique os objetivos principais do site ScriptHadder e quais problemas ele resolve.</li>
+          <li><strong>Análise de Requisitos:</strong> Liste os requisitos funcionais e não funcionais do site.</li>
+          <li><strong>Design:</strong> Descreva como seria o design arquitetural e de interface do sistema.</li>
+          <li><strong>Implementação:</strong> Explique como o site foi/seria implementado (tecnologias utilizadas, boas práticas, segurança aplicada).</li>
+          <li><strong>Testes:</strong> Crie um plano de testes (funcionais, de segurança e de performance).</li>
+          <li><strong>Deploy & Manutenção:</strong> Mostre como o site deve ser publicado e mantido de forma segura.</li>
+        </ol>
+      </div>
+
+      <div class="resources">
+        <h3>🔗 Recursos de Apoio</h3>
+        <ul>
+          <li><a href="https://owasp.org/Top10/" target="_blank">OWASP Top 10 - Segurança em Aplicações Web</a></li>
+          <li><a href="https://www.iso.org/standard/45170.html" target="_blank">ISO/IEC 27001 - Gestão de Segurança da Informação</a></li>
+          <li><a href="https://www.atlassian.com/software/jira/guides/devops/devsecops" target="_blank">Guia Atlassian sobre DevSecOps</a></li>
+          <li><a href="https://martinfowler.com/bliki/ShiftLeft.html" target="_blank">Martin Fowler - Conceito de Shift Left</a></li>
+        </ul>
+      </div>
+
+      <div class="btn-actions">
+        <a href="#" class="btn-pdf" onclick="baixarPDF()">📄 Baixar Instruções em PDF</a>
+        <a href="#" class="btn-next">➡ Próximo Módulo</a>
+        <a href="trilha-1.html" class="btn-back">⬅ Voltar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <h3>Script<span>Hadder</span></h3>
+            <img src="src/img/icone-sem-fundo.png" alt="Logo">
+          </div>
+          <p>Transformando ideias em soluções digitais inovadoras. Sua parceira em tecnologia.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Dev. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PDF Script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script>
+    function baixarPDF() {
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF();
+
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(16);
+      doc.text("Prática 1 - DevSecOps: Análise seguindo o SDLC do site ScriptHadder", 20, 20);
+
+      doc.setFont("helvetica", "normal");
+      doc.setFontSize(12);
+      let conteudo = `
+    Objetivo:
+Aplicar os conceitos do SDLC para analisar e documentar o desenvolvimento do site ScriptHadder.
+
+    Etapas da Atividade:
+1. Planejamento: objetivos e metas do site.
+2. Análise de Requisitos: funcionais e não funcionais.
+3. Design: arquitetura e interface.
+4. Implementação: tecnologias e boas práticas.
+5. Testes: funcionais, segurança e performance.
+6. Deploy & Manutenção: publicação e segurança contínua.
+
+    Recursos de Apoio:
+- OWASP Top 10: https://owasp.org/Top10/
+- ISO/IEC 27001: https://www.iso.org/standard/45170.html
+- Atlassian DevSecOps: https://www.atlassian.com/software/jira/guides/devops/devsecops
+- Shift Left: https://martinfowler.com/bliki/ShiftLeft.html
+      `;
+      doc.text(conteudo, 20, 40, { maxWidth: 170 });
+      doc.save("Pratica1-DevSecOps-ScriptHadder.pdf");
+    }
+  </script>
+</body>
+</html>

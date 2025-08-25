@@ -1,0 +1,95 @@
+.practice-section {
+    padding: 80px 10%;
+    background: #f9fafb;
+}
+
+.practice-container {
+    max-width: 1000px;
+    margin: auto;
+    background: #fff;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+.practice-container h2 {
+    font-size: 2rem;
+    color: #067d8d;
+    margin-bottom: 15px;
+}
+
+.practice-container p {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.practice-steps {
+    margin: 30px 0;
+    color: black;
+}
+
+.practice-steps ol {
+    list-style: decimal;
+    margin-left: 20px;
+}
+
+.practice-steps li {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.resources {
+    background: #f0fdfd;
+    border-left: 4px solid #067d8d;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+.resources h3 {
+    margin-bottom: 10px;
+    color: #067d8d;
+}
+
+.btn-actions {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn-actions a {
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-pdf {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #fff;
+}
+
+.btn-pdf:hover {
+    background: linear-gradient(135deg, #1e40af, #1d4ed8);
+}
+
+.btn-next {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #fff;
+}
+
+.btn-next:hover {
+    background: linear-gradient(135deg, #059669, #047857);
+}
+
+.btn-back {
+    background: #f3f4f6;
+    color: #374151;
+    border: 2px solid #d1d5db;
+}
+
+.btn-back:hover {
+    background: #e5e7eb;
+    color: #111827;
+}
